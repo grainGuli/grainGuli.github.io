@@ -1,11 +1,11 @@
 {
   "channel": "stable",
   "latest": {
-    "versionCode": 59,
-    "versionName": "1.0.30",
-    "apk": "https://github.com/grainGuli/grainGuli.github.io/releases/download/v1.0.30/app-release.apk",
-    "sha256": "C1E92C118DCE4BE9511CE339BC09EAE02E5807CDF59F04CEA0B122D465E1E80C",
-    "notes": "1.0.30（桌面访问 Web 端 macOS 26 Liquid Glass 美化；浏览器首启不再自动恢复上次会话；修复智能体技能点选任意模型后被强制切回 Ollama 的问题）"
+    "versionCode": 62,
+    "versionName": "1.0.33",
+    "apk": "https://github.com/grainGuli/grainGuli.github.io/releases/download/v1.0.33/app-release.apk",
+    "sha256": "688149263E59E3AFECF04FF95870F77C84653E447D4E4E2D55203D9E3418DF60",
+    "notes": "1.0.33（「谷粒」智能体新增专用能力工具化：对话中可让谷粒直接唤起智能相册/智能抠图/视频瞬间/迷你花园/手机操作/提示词实验室等专用能力页）"
   },
   "resources": []
 }
