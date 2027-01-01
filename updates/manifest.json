@@ -1,0 +1,11 @@
+{
+  "channel": "stable",
+  "latest": {
+    "versionCode": 59,
+    "versionName": "1.0.30",
+    "apk": "https://github.com/grainGuli/grainGuli.github.io/releases/download/v1.0.30/app-release.apk",
+    "sha256": "C1E92C118DCE4BE9511CE339BC09EAE02E5807CDF59F04CEA0B122D465E1E80C",
+    "notes": "1.0.30（桌面访问 Web 端 macOS 26 Liquid Glass 美化；浏览器首启不再自动恢复上次会话；修复智能体技能点选任意模型后被强制切回 Ollama 的问题）"
+  },
+  "resources": []
+}
